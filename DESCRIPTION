@@ -1,0 +1,34 @@
+Package: mlfmm
+Title: Multilevel Factor Mixture Models
+Version: 0.0.0.9000
+Authors@R:
+    person("Mehmet Cahit", email = "191721087+cahitgs@users.noreply.github.com", role = c("aut", "cre"))
+Description: Maximum likelihood estimation of multilevel factor mixture
+    models for clustered data, such as students within schools, without
+    external software. Covers the three kinds of construct in the tutorial
+    of Cao, Wang and Kim (2025) <doi:10.1080/10705511.2024.2332257>:
+    constructs at the within level, at the between level, and at both
+    levels, with latent classes of observations and of clusters. Differences
+    between clusters in the class proportions are modelled with
+    between-level latent classes (nonparametric approach) or with normally
+    distributed random effects (parametric approach). Item responses may be
+    missing.
+License: GPL (>= 3)
+URL: https://github.com/cahitgs/mlfmm
+BugReports: https://github.com/cahitgs/mlfmm/issues
+Encoding: UTF-8
+Depends:
+    R (>= 4.1.0)
+Imports:
+    parallel,
+    stats
+Suggests:
+    bslib,
+    haven,
+    numDeriv,
+    readxl,
+    shiny,
+    testthat (>= 3.0.0)
+Config/testthat/edition: 3
+Roxygen: list(markdown = TRUE)
+Config/roxygen2/version: 8.1.1
