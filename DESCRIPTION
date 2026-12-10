@@ -2,7 +2,7 @@ Package: mlfmm
 Title: Multilevel Factor Mixture Models
 Version: 0.0.0.9000
 Authors@R:
-    person("Mehmet Cahit", email = "191721087+cahitgs@users.noreply.github.com", role = c("aut", "cre"))
+    person("Mehmet Cahit", "Marangoz", email = "191721087+cahitgs@users.noreply.github.com", role = c("aut", "cre"))
 Description: Maximum likelihood estimation of multilevel factor mixture
     models for clustered data, such as students within schools, without
     external software. Covers the three kinds of construct in the tutorial
